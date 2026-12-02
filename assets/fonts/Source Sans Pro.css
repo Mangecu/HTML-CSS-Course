@@ -1,0 +1,144 @@
+@font-face {
+    font-family: 'Source Sans Pro';
+    src: url('Source Sans Pro/SourceSansPro-Bold.eot');
+    src: local('Source Sans Pro Bold'), local('SourceSansPro-Bold'),
+        url('Source Sans Pro/SourceSansPro-Bold.eot?#iefix') format('embedded-opentype'),
+        url('Source Sans Pro/SourceSansPro-Bold.woff2') format('woff2'),
+        url('Source Sans Pro/SourceSansPro-Bold.woff') format('woff'),
+        url('Source Sans Pro/SourceSansPro-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Source Sans Pro';
+    src: url('Source Sans Pro/SourceSansPro-ExtraLightItalic.eot');
+    src: local('Source Sans Pro ExtraLight Italic'), local('SourceSansPro-ExtraLightItalic'),
+        url('Source Sans Pro/SourceSansPro-ExtraLightItalic.eot?#iefix') format('embedded-opentype'),
+        url('Source Sans Pro/SourceSansPro-ExtraLightItalic.woff2') format('woff2'),
+        url('Source Sans Pro/SourceSansPro-ExtraLightItalic.woff') format('woff'),
+        url('Source Sans Pro/SourceSansPro-ExtraLightItalic.ttf') format('truetype');
+    font-weight: 200;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Source Sans Pro';
+    src: url('Source Sans Pro/SourceSansPro-Light.eot');
+    src: local('Source Sans Pro Light'), local('SourceSansPro-Light'),
+        url('Source Sans Pro/SourceSansPro-Light.eot?#iefix') format('embedded-opentype'),
+        url('Source Sans Pro/SourceSansPro-Light.woff2') format('woff2'),
+        url('Source Sans Pro/SourceSansPro-Light.woff') format('woff'),
+        url('Source Sans Pro/SourceSansPro-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Source Sans Pro';
+    src: url('Source Sans Pro/SourceSansPro-BoldItalic.eot');
+    src: local('Source Sans Pro Bold Italic'), local('SourceSansPro-BoldItalic'),
+        url('Source Sans Pro/SourceSansPro-BoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('Source Sans Pro/SourceSansPro-BoldItalic.woff2') format('woff2'),
+        url('Source Sans Pro/SourceSansPro-BoldItalic.woff') format('woff'),
+        url('Source Sans Pro/SourceSansPro-BoldItalic.ttf') format('truetype');
+    font-weight: bold;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Source Sans Pro';
+    src: url('Source Sans Pro/SourceSansPro-LightItalic.eot');
+    src: local('Source Sans Pro Light Italic'), local('SourceSansPro-LightItalic'),
+        url('Source Sans Pro/SourceSansPro-LightItalic.eot?#iefix') format('embedded-opentype'),
+        url('Source Sans Pro/SourceSansPro-LightItalic.woff2') format('woff2'),
+        url('Source Sans Pro/SourceSansPro-LightItalic.woff') format('woff'),
+        url('Source Sans Pro/SourceSansPro-LightItalic.ttf') format('truetype');
+    font-weight: 300;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Source Sans Pro';
+    src: url('Source Sans Pro/SourceSansPro-Black.eot');
+    src: local('Source Sans Pro Black'), local('SourceSansPro-Black'),
+        url('Source Sans Pro/SourceSansPro-Black.eot?#iefix') format('embedded-opentype'),
+        url('Source Sans Pro/SourceSansPro-Black.woff2') format('woff2'),
+        url('Source Sans Pro/SourceSansPro-Black.woff') format('woff'),
+        url('Source Sans Pro/SourceSansPro-Black.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Source Sans Pro';
+    src: url('Source Sans Pro/SourceSansPro-Regular.eot');
+    src: local('Source Sans Pro Regular'), local('SourceSansPro-Regular'),
+        url('Source Sans Pro/SourceSansPro-Regular.eot?#iefix') format('embedded-opentype'),
+        url('Source Sans Pro/SourceSansPro-Regular.woff2') format('woff2'),
+        url('Source Sans Pro/SourceSansPro-Regular.woff') format('woff'),
+        url('Source Sans Pro/SourceSansPro-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Source Sans Pro';
+    src: url('Source Sans Pro/SourceSansPro-SemiBold.eot');
+    src: local('Source Sans Pro SemiBold'), local('SourceSansPro-SemiBold'),
+        url('Source Sans Pro/SourceSansPro-SemiBold.eot?#iefix') format('embedded-opentype'),
+        url('Source Sans Pro/SourceSansPro-SemiBold.woff2') format('woff2'),
+        url('Source Sans Pro/SourceSansPro-SemiBold.woff') format('woff'),
+        url('Source Sans Pro/SourceSansPro-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Source Sans Pro';
+    src: url('Source Sans Pro/SourceSansPro-Italic.eot');
+    src: local('Source Sans Pro Italic'), local('SourceSansPro-Italic'),
+        url('Source Sans Pro/SourceSansPro-Italic.eot?#iefix') format('embedded-opentype'),
+        url('Source Sans Pro/SourceSansPro-Italic.woff2') format('woff2'),
+        url('Source Sans Pro/SourceSansPro-Italic.woff') format('woff'),
+        url('Source Sans Pro/SourceSansPro-Italic.ttf') format('truetype');
+    font-weight: normal;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Source Sans Pro';
+    src: url('Source Sans Pro/SourceSansPro-SemiBoldItalic.eot');
+    src: local('Source Sans Pro SemiBold Italic'), local('SourceSansPro-SemiBoldItalic'),
+        url('Source Sans Pro/SourceSansPro-SemiBoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('Source Sans Pro/SourceSansPro-SemiBoldItalic.woff2') format('woff2'),
+        url('Source Sans Pro/SourceSansPro-SemiBoldItalic.woff') format('woff'),
+        url('Source Sans Pro/SourceSansPro-SemiBoldItalic.ttf') format('truetype');
+    font-weight: 600;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Source Sans Pro';
+    src: url('Source Sans Pro/SourceSansPro-BlackItalic.eot');
+    src: local('Source Sans Pro Black Italic'), local('SourceSansPro-BlackItalic'),
+        url('Source Sans Pro/SourceSansPro-BlackItalic.eot?#iefix') format('embedded-opentype'),
+        url('Source Sans Pro/SourceSansPro-BlackItalic.woff2') format('woff2'),
+        url('Source Sans Pro/SourceSansPro-BlackItalic.woff') format('woff'),
+        url('Source Sans Pro/SourceSansPro-BlackItalic.ttf') format('truetype');
+    font-weight: 900;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Source Sans Pro';
+    src: url('Source Sans Pro/SourceSansPro-ExtraLight.eot');
+    src: local('Source Sans Pro ExtraLight'), local('SourceSansPro-ExtraLight'),
+        url('Source Sans Pro/SourceSansPro-ExtraLight.eot?#iefix') format('embedded-opentype'),
+        url('Source Sans Pro/SourceSansPro-ExtraLight.woff2') format('woff2'),
+        url('Source Sans Pro/SourceSansPro-ExtraLight.woff') format('woff'),
+        url('Source Sans Pro/SourceSansPro-ExtraLight.ttf') format('truetype');
+    font-weight: 200;
+    font-style: normal;
+}
+
